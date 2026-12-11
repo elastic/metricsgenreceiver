@@ -1,5 +1,5 @@
 # This currently only works for OS X ARM64.
-OCB_VERSION ?= 0.166.0
+OCB_VERSION ?= 0.167.0
 
 .PHONY: test
 test:
